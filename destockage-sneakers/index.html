@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Déstockage sneakers France · Étude de marché</title>
+<meta name="description" content="Où trouver des Nike, adidas, Puma et ASICS authentiques en déstockage autour de 50&nbsp;€ ? Prix médians relevés sur 17 sites, acteurs, risques d'authenticité et calcul de marge.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Une médiane à 50&nbsp;€ n'existe que chez Puma et dans les vieux stocks">
+<meta property="og:description" content="Étude de marché du déstockage de sneakers authentiques en France : ≈ 480 prix relevés sur 17 sites, novembre 2026.">
+<meta property="og:url" content="https://alessandri34.github.io/vietnam-sourcing-brief/destockage-sneakers/">
+<meta property="og:image" content="https://alessandri34.github.io/vietnam-sourcing-brief/destockage-sneakers/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://alessandri34.github.io/vietnam-sourcing-brief/destockage-sneakers/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306222e'/%3E%3Cpath d='M5 21h22' stroke='%23dff1f7' stroke-width='2'/%3E%3Ccircle cx='14' cy='21' r='5' fill='%23ff2e7e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: market study passed to partners
+   IDEA a price-desk sheet: every site placed on one euro rule, 50&nbsp;€ marked in pink
+   PICTURE strip chart of median sale price per site against the 50&nbsp;€ line, with share ≤ 50&nbsp;€
+   COLOUR ice ground, ink, hot pink for the 50&nbsp;€ target
+   TYPE Space Grotesk 500/700 + Inter
+   LAYOUT finding + key figures across the top, full-width chart beneath; phone stacks */
+:root{color-scheme:light dark;--bg:#dff1f7;--ink:#06222e;--mute:#3d5a66;--rule:#b5d3de;--card:#ffffff;--pink:#ff2e7e;--pinksoft:#ffd3e3;--pinkink:#c8004f}
+@media (prefers-color-scheme:dark){:root{--bg:#06222e;--ink:#e6f4f8;--mute:#9dbcc7;--rule:#1d4352;--card:#0b2f3d;--pinksoft:#5a1530;--pinkink:#ff6fa3}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip;-webkit-text-size-adjust:100%}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:700;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,32px);font-weight:700;margin-bottom:14px;max-width:34ch}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+.lede{font-size:18px;margin-top:16px;max-width:62ch}
+.meta{color:var(--mute);font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);padding-top:env(safe-area-inset-top,0px)}
+nav .in{display:flex;gap:4px 18px;overflow-x:auto;white-space:nowrap;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;color:var(--bg);text-decoration:none;font-size:14px;font-weight:500;padding:4px 0;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-decoration-color:var(--pink)}
+nav b{color:var(--pink);font-family:"Space Grotesk",sans-serif;margin-right:6px}
+.top{display:grid;gap:28px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.kpi{background:var(--bg);padding:14px 16px}
+.kpi b{display:block;font:700 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.kpi span{font-size:14px;color:var(--mute)}
+.kpi.hot b{color:var(--pink)}
+.chart{margin-top:30px;background:var(--card);border:1px solid var(--rule);padding:18px clamp(12px,2vw,24px) 14px}
+.chead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-bottom:10px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--ink)}
+.legend i.o{background:transparent;border:2px solid var(--ink)}
+.legend i.l{width:3px;height:13px;border-radius:0;background:var(--pink)}
+.row{display:grid;grid-template-columns:13em minmax(0,1fr) 7.5em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--rule)}
+.row.axis{border-top:0;padding:0 0 4px}
+.nm{font-size:15px;font-weight:600;line-height:1.2}
+.nm small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.nm a{text-decoration:none}
+.trk{position:relative;height:30px}
+.trk .base{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--rule)}
+.trk .th{position:absolute;top:-8px;bottom:-8px;width:2px;background:var(--pink);opacity:.85}
+.trk .bar{position:absolute;top:50%;height:6px;margin-top:-3px;background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:3px}
+.trk .dot{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--ink);z-index:2}
+.trk .dot.o{background:var(--card);border:2.5px solid var(--ink)}
+.trk .dot.hit{background:var(--pink)}
+.trk .dot.o.hit{background:var(--card);border-color:var(--pink)}
+.trk .v{position:absolute;top:50%;transform:translate(12px,-50%);background:var(--card);padding:0 4px;z-index:1;font:600 14px "Space Grotesk",sans-serif;white-space:nowrap}
+.ticks{position:relative;height:18px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span.p{color:var(--pinkink);font-weight:600}
+.pc{display:flex;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pc .m{flex:1;height:8px;background:var(--rule);border-radius:4px;overflow:hidden}
+.pc .m i{display:block;height:100%;background:var(--pink)}
+.note{font-size:13px;color:var(--mute);margin-top:10px;max-width:none}
+.alt{background:var(--card)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:24px 36px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:10px;border:1px solid var(--rule);white-space:nowrap;font-weight:500}
+.tag.go{background:var(--pinksoft);border-color:var(--pink)}
+.tag.x{color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--rule);padding:16px 18px}
+.card p{font-size:15px;margin:0 0 6px}
+ul,ol{margin:0 0 12px;padding-left:20px;max-width:72ch}
+li{margin-bottom:6px}
+.check{list-style:none;padding:0;counter-reset:c;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 32px;max-width:none}
+.check li{counter-increment:c;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 10px;padding:10px 0;border-top:1px solid var(--rule);margin:0}
+.check li::before{content:counter(c);font:700 22px/1 "Space Grotesk",sans-serif;color:var(--pink);grid-row:span 2}
+.check b{display:block}
+.check span{font-size:15px;color:var(--mute)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.ctl{margin-bottom:16px}
+.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:6px}
+.ctl output{font-family:"Space Grotesk",sans-serif}
+input[type=range]{width:100%;accent-color:var(--pink);height:32px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.presets button{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);padding:8px 12px;min-height:40px;cursor:pointer}
+.presets button:hover,.presets button:focus-visible{border-color:var(--pink)}
+.res{border:1px solid var(--rule);background:var(--card)}
+.res div{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-bottom:1px solid var(--rule);font-size:15px;font-variant-numeric:tabular-nums}
+.res div:last-child{border-bottom:0;font-weight:700;font-size:18px}
+.res .neg{color:var(--pinkink)}
+.fiches{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--rule)}
+.alt details{background:var(--bg)}
+summary{cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .t{font:700 18px/1.2 "Space Grotesk",sans-serif}
+summary .t small{display:block;font:400 14px/1.4 Inter,sans-serif;color:var(--mute);margin-top:2px}
+summary .s{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+summary .s em{font:700 18px "Space Grotesk",sans-serif;font-style:normal;white-space:nowrap}
+summary::after{content:"+";font:500 22px/1 "Space Grotesk",sans-serif;color:var(--pink);grid-column:2;grid-row:1}
+details[open] summary::after{content:"−"}
+summary .s{grid-column:1/-1}
+.fb{padding:4px 16px 16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 28px}
+.fb dl{margin:0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:6px 12px;font-size:15px;align-content:start}
+.fb dt{color:var(--mute);font-weight:500}
+.fb dd{margin:0}
+.fb table{font-size:14px}
+.fb td,.fb th{padding:6px 8px}
+.src{font-size:14px;columns:2 320px;column-gap:36px}
+.src li{break-inside:avoid}
+a{color:inherit;text-decoration-color:var(--pink);text-underline-offset:2px}
+footer{font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--rule);padding-top:18px}
+.copy{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);padding:8px 12px;min-height:40px;cursor:pointer}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.fb{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr) 6.5em;grid-template-areas:"n p" "t t";gap:2px 10px}.row .nm{grid-area:n}.row .pc{grid-area:p}.row .trk,.row .ticks{grid-area:t}.row.axis .sp{display:none}.calc{grid-template-columns:minmax(0,1fr)}.fb dl{grid-template-columns:minmax(0,1fr)}.fb dt{margin-top:6px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;flex:none}.stack td[data-l=""]::before{content:none}}
+@media print{nav,.presets,.copy,.calc input{display:none}body{background:#fff;color:#000}.band{padding-block:16px}details{border:0}details>summary::after{content:none}.alt{background:#fff}a{text-decoration:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sommaire"><div class="in">
+  <a href="#top"><b>50&nbsp;€</b>Synthèse</a>
+  <a href="#marques">Marques</a>
+  <a href="#acteurs">Acteurs</a>
+  <a href="#fiches">Fiches sites</a>
+  <a href="#risques">Authenticité</a>
+  <a href="#verifier">Checklist</a>
+  <a href="#marge">Rentabilité</a>
+  <a href="#contexte">Contexte</a>
+  <a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Une médiane à 50&nbsp;€ n'existe que chez Puma et dans les vieux stocks</h1>
+      <p class="lede">Sur 17 sites relevés, les Nike, adidas et ASICS authentiques pour adulte se vendent en promotion entre 70 et 120&nbsp;€ de prix médian, même en plein Black Friday. Les déstockeurs qui tiennent 50&nbsp;€ y arrivent avec des fins de série anciennes, de l'entrée de gamme ou du Puma.</p>
+      <p class="meta">Étude de marché · relevé du 28 novembre 2026, semaine du Black Friday. Ces prix sont proches du point bas de l'année. Chaussures adultes uniquement.</p>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b>≈ 480</b><span>prix relevés sur 17 sites</span></div>
+      <div class="kpi"><b>72&nbsp;€</b><span>médiane Zalando, 4 marques (n = 99)</span></div>
+      <div class="kpi hot"><b>83&nbsp;%</b><span>des Puma soldées à 50&nbsp;€ ou moins chez Zalando</span></div>
+      <div class="kpi"><b>0&nbsp;%</b><span>des adidas et ASICS à 50&nbsp;€ ou moins chez Zalando</span></div>
+    </div>
+  </div>
+
+  <div class="chart">
+    <div class="chead">
+      <h3>Prix médian soldé par site, et part des articles à 50&nbsp;€ ou moins</h3>
+      <div class="legend"><span><i></i>relevé direct</span><span><i class="o"></i>extraits de recherche (fiabilité faible)</span><span><i class="l"></i>cible 50&nbsp;€</span></div>
+    </div>
+    <div id="rows"></div>
+    <p class="note">Échantillons de 7 à 99 articles par site, relevés en page 1 des listings avec le tri par défaut. La médiane donne un ordre de grandeur, pas une mesure du catalogue entier. Cliquer sur un site ouvre sa fiche détaillée. Non mesurables : Showroomprivé et Privé by Zalando (connexion requise), Foot Locker et JD Sports (grilles générées en JavaScript), Kickz (bloqué), Destock Sport et Mode (site en erreur), TK Maxx (pas de vente en ligne en France).</p>
+  </div>
+</div></section>
+
+<section class="band alt" id="marques"><div class="wrap">
+  <h2>Chaque marque a son propre niveau de prix</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Marque</th><th>Outlet officiel FR</th><th>Zalando promo</th><th>Ce qui passe sous 50&nbsp;€</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Marque"><b>Puma</b> <span class="tag go">dans la cible</span></td><td data-l="Outlet officiel" class="n">≈ 39&nbsp;€ · 80&nbsp;% ≤ 50&nbsp;€</td><td data-l="Zalando" class="n">37&nbsp;€ · 83&nbsp;%</td><td data-l="Sous 50&nbsp;€">Presque tout le lifestyle : Palermo 37&nbsp;€, Speedcat OG 36&nbsp;€, Mostro OG 40&nbsp;€ (au lieu de 130&nbsp;€), Smash 3.0 30&nbsp;€. L'outlet compte 954 articles côté femme et 706 côté homme.</td></tr>
+      <tr><td data-l="Marque"><b>adidas</b></td><td data-l="Outlet officiel" class="n">≈ 65&nbsp;€ · 38&nbsp;%*</td><td data-l="Zalando" class="n">83&nbsp;€ · 0&nbsp;%</td><td data-l="Sous 50&nbsp;€">L'entrée de gamme running (Runfalcon, Duramo, Galaxy à 36&nbsp;€) et les vieux modèles chez les déstockeurs : Ultraboost 20 à 44&nbsp;€, Superstar à 40&nbsp;€.</td></tr>
+      <tr><td data-l="Marque"><b>Nike</b></td><td data-l="Outlet officiel" class="n">≈ 120&nbsp;€ · 6&nbsp;%</td><td data-l="Zalando" class="n">72&nbsp;€ · 12&nbsp;%</td><td data-l="Sous 50&nbsp;€">Surtout l'enfant et l'ado sur nike.com, la Quest 7 à 48&nbsp;€ et la Cortez SE à 50&nbsp;€. Aussi les ventes flash : Dunk Retro à 47,99&nbsp;€ chez Veepee (offre expirée).</td></tr>
+      <tr><td data-l="Marque"><b>ASICS</b></td><td data-l="Outlet officiel" class="n">112&nbsp;€ · 6&nbsp;%</td><td data-l="Zalando" class="n">120&nbsp;€ · 0&nbsp;%</td><td data-l="Sous 50&nbsp;€">Gel-Excite 10 à 50&nbsp;€, Gel-Mai Knit à 30&nbsp;€ et Gel-Tactic à 33&nbsp;€ chez Sport-Outlet. L'outlet officiel vend le running de la saison précédente (Nimbus 27, Kayano 32). Avec −20&nbsp;% dès 2 paires, la médiane tombe à environ 90&nbsp;€.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">* Le site adidas a bloqué la lecture automatique : chiffres tirés de 13 extraits de recherche non datés.</p>
+</div></section>
+
+<section class="band" id="acteurs"><div class="wrap">
+  <h2>Les déstockeurs qui collent au cahier des charges</h2>
+  <p>Critères retenus : produits authentiques, distributeur identifié, plusieurs des 4 marques, modèles anciens, médiane proche de 50&nbsp;€. Aucun acteur ne coche toutes les cases : plus la gamme est large, plus le prix monte.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Acteur</th><th>Qui</th><th>Marques</th><th>Médiane</th><th>≤ 50&nbsp;€</th><th>Avis</th><th>Verdict</th></tr></thead>
+    <tbody id="actors"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band alt" id="fiches"><div class="wrap">
+  <h2>Fiches détaillées : société, prix relevés, conditions</h2>
+  <p>Chaque fiche liste les prix effectivement lus (prix barré → prix soldé). Les prix marqués d'un astérisque proviennent d'extraits de moteur de recherche, pas de la page du site.</p>
+  <div class="fiches" id="fichelist"></div>
+</div></section>
+
+<section class="band" id="risques"><div class="wrap">
+  <h2>Authenticité : trois pièges, dont un qui touche directement le sourcing Vietnam</h2>
+  <div class="cards">
+    <div class="card"><h3>Faux sites « Factory Store »</h3><p>Des réseaux de boutiques frauduleuses copient Nike et ses outlets, avec −50 à −80&nbsp;% sur des modèles épuisés. Malwarebytes a documenté en 2026 un réseau de plus de 20 000 faux sites.</p><p><b>Test simple :</b> un modèle épuisé chez la marque mais bradé ailleurs, c'est presque toujours une arnaque.</p></div>
+    <div class="card"><h3>Vendeurs tiers des marketplaces</h3><p>Sur Decathlon, aucune paire Nike relevée n'était vendue par Nike : uniquement des vendeurs tiers, dont un revendeur « hype » au-dessus du prix public (une Air Max 97 à 401&nbsp;€). Spartoo mélange stock propre et marketplace.</p><p><b>À vérifier :</b> le nom du vendeur sur chaque fiche produit, pas seulement l'enseigne qui héberge l'annonce.</p></div>
+    <div class="card"><h3>Le surplus d'usine est juridiquement de la contrefaçon</h3><p>Le droit de marque ne s'épuise qu'à la première mise sur le marché <b>dans l'Espace économique européen (EEE), avec l'accord de la marque</b> (CJUE). Une paire « surplus » ou « second choix » sortie d'une usine vietnamienne sans cet accord reste une contrefaçon, même si elle est physiquement identique.</p><p><b>Preuve :</b> c'est au revendeur de démontrer la provenance EEE, paire par paire.</p></div>
+  </div>
+  <div class="cols" style="margin-top:24px">
+    <div>
+      <h3>Lots B2B : ce qu'on trouve, et ce que ça vaut</h3>
+      <p>Sur Destockplus, des vendeurs (annonces non vérifiées) proposent 100 Nike Blazer Mid '77 à 45&nbsp;€ la paire, « facture 1er choix, stock Europe », ainsi que des lots mixtes de marques à 14,90&nbsp;€ la paire, avec un minimum de 100 paires. Merkandi agrège des lots européens avec Nike, adidas et Puma.</p>
+    </div>
+    <div>
+      <h3>Avant tout paiement</h3>
+      <p>Exiger la facture d'origine du distributeur agréé dans l'EEE, le détail par référence et par taille, des photos des étiquettes intérieures (code article, pays de fabrication, dates) et une inspection physique avant paiement. Un lot qui arrive sans boîte d'origine et avec une courbe de tailles incomplète vaut nettement moins que son prix affiché par paire.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="verifier"><div class="wrap">
+  <h2>Vérifier un déstockeur en 8 points</h2>
+  <ol class="check">
+    <li><b>Société immatriculée</b><span>SIREN et RCS dans les mentions légales, vérifiables sur annuaire-entreprises.data.gouv.fr. Pas de procédure collective au BODACC.</span></li>
+    <li><b>Adresse physique réelle</b><span>Un entrepôt ou des magasins, comme Espace des Marques (17 magasins) ou Dégriffstock (environ 25).</span></li>
+    <li><b>Âge du domaine</b><span>Un site de moins d'un an qui vend du Nike à −70&nbsp;% est le schéma type des fausses boutiques.</span></li>
+    <li><b>Avis nombreux et récents</b><span>Plusieurs milliers d'avis, dont des avis des 12 derniers mois. Destock Sport et Mode affiche 18 000 avis, mais seulement 4 sur la dernière année.</span></li>
+    <li><b>Prix cohérent avec l'outlet officiel</b><span>Un prix 30 à 50&nbsp;% sous l'outlet de la marque, sur un modèle actuel, doit alerter.</span></li>
+    <li><b>Nom du vendeur sur les marketplaces</b><span>Sur Decathlon, Spartoo ou Cdiscount, chaque paire a son propre vendeur.</span></li>
+    <li><b>Paiement protégé</b><span>Carte bancaire ou PayPal, jamais de virement ou de crypto. Un retour possible sous 14 jours au minimum.</span></li>
+    <li><b>Modèles anciens plausibles</b><span>Un vrai déstockeur vend des références d'il y a 1 à 4 ans (Ultraboost 20, Kayano 26), pas les sorties du mois.</span></li>
+  </ol>
+</div></section>
+
+<section class="band" id="marge"><div class="wrap">
+  <h2>Vendre à 50&nbsp;€ n'est rentable qu'avec un achat à moins de 20&nbsp;€ la paire</h2>
+  <div class="calc">
+    <div>
+      <p>Pour un projet de déstockeur, il faut raisonner à l'envers à partir du prix de vente. Les coûts par défaut sont des <b>hypothèses</b> courantes en e-commerce de chaussures, à remplacer par les vrais devis.</p>
+      <div class="presets" role="group" aria-label="Scénarios">
+        <button type="button" data-p="50,18,15,7">Cible 50&nbsp;€</button>
+        <button type="button" data-p="50,14.9,15,7">Lot mixte à 14,90&nbsp;€</button>
+        <button type="button" data-p="60,45,15,7">Lot Blazer à 45&nbsp;€</button>
+        <button type="button" data-p="75,25,20,9">Montée en gamme 75&nbsp;€</button>
+      </div>
+      <div class="ctl"><label for="pv">Prix de vente TTC <output id="pvo"></output></label><input type="range" id="pv" min="30" max="120" step="1" value="50"></div>
+      <div class="ctl"><label for="pa">Prix d'achat HT par paire <output id="pao"></output></label><input type="range" id="pa" min="5" max="60" step="0.1" value="18"></div>
+      <div class="ctl"><label for="rt">Taux de retour <output id="rto"></output></label><input type="range" id="rt" min="0" max="40" step="1" value="15"></div>
+      <div class="ctl"><label for="ac">Coût d'acquisition par commande <output id="aco"></output></label><input type="range" id="ac" min="0" max="20" step="0.5" value="7"></div>
+    </div>
+    <div>
+      <div class="res" id="res" aria-live="polite"></div>
+      <p class="note">Hypothèses fixes : TVA 20&nbsp;%, préparation et expédition 6,50&nbsp;€, coût d'un retour 12&nbsp;€, frais de paiement 1,5&nbsp;% du prix TTC. Avec ces valeurs, une Blazer achetée 45&nbsp;€ la paire en lot perd de l'argent même revendue 60&nbsp;€. Ne sont pas comptés : les invendus, les tailles orphelines et le stockage.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="contexte"><div class="wrap cols">
+  <div>
+    <h2>Le contexte joue pour l'acheteur, pas pour le déstockeur</h2>
+    <ul>
+      <li><b>Nike vide ses stocks.</b> Sur l'exercice 2026, Nike a fortement démarqué et écoulé de grandes quantités de lifestyle vieillissant en off-price (selon Bernstein). Marge brute du 3e trimestre : 40,2&nbsp;% (−130 points de base). L'offre de destock Nike se resserrera une fois le stock assaini.</li>
+      <li><b>Les ventes flash reculent.</b> Showroomprivé en 2025 : volume d'affaires 892,8 M€ (−10,7&nbsp;%), chiffre d'affaires net 559 M€ (−13,5&nbsp;%), perte d'environ 31 M€, puis −5,8&nbsp;% au 1er trimestre 2026. The Bradery a été revendue à ses fondateurs fin 2025. Veepee : 3,3 Md€ de ventes TTC en 2024.</li>
+      <li><b>Les marques déstockent elles-mêmes.</b> Les outlets officiels comptent 989 articles chez Nike et plus de 1 600 chez Puma : la marque garde pour elle la marge de fin de série.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Méthode et limites</h2>
+    <ul>
+      <li>Relevé le 28/11/2026, semaine du Black Friday : hors période, les médianes seront probablement plus hautes.</li>
+      <li>Page 1 des listings avec le tri par défaut, chaussures adultes uniquement. Ce tri surpondère le haut de gamme chez Nike et le lifestyle bon marché chez Puma.</li>
+      <li>adidas officiel, Espace des Marques, Spartoo et Veepee : extraits de recherche seulement, à vérifier dans un navigateur.</li>
+      <li>Les prix barrés de Modz (−50&nbsp;% partout) et de certaines ventes flash sont des références déclarées par le vendeur, pas des prix publics vérifiés.</li>
+      <li>Prochaine étape utile : refaire le même relevé en janvier (soldes) puis en mars (hors promotion) pour obtenir une médiane annuelle.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+  <h2>Sources</h2>
+  <ul class="src">
+    <li><a href="https://www.nike.com/fr/w/promotions-chaussures-3yaepzy7ok">Nike FR, promotions chaussures</a></li>
+    <li><a href="https://www.nike.com/fr/help/a/expedition-livraison-ue">Nike FR, conditions de livraison</a></li>
+    <li><a href="https://eu.puma.com/fr/fr/outlet/homme/chaussures">Puma FR, outlet homme</a></li>
+    <li><a href="https://outlet.asics.com/fr/fr-fr/outlet-men-shoes/c/ao10200000/">ASICS FR, outlet</a></li>
+    <li><a href="https://www.adidas.fr/outlet-chaussures">adidas FR, outlet (lu via extraits)</a></li>
+    <li><a href="https://www.sport-outlet.fr/collections/chaussures-pour-hommes">Sport-Outlet</a></li>
+    <li><a href="https://www.degriffstock.com/297-baskets-sneakers">Dégriffstock</a></li>
+    <li><a href="https://fr.trustpilot.com/review/www.espace-des-marques.com">Espace des Marques, Trustpilot</a></li>
+    <li><a href="https://www.modz.fr/chaussures-homme/chaussures/baskets/">Modz</a></li>
+    <li><a href="https://www.zeshoes.com/fr/1450-basket-homme">ZeShoes</a></li>
+    <li><a href="https://www.sportsshoes.com/fr-fr/products/sale/shoes">SportsShoes, outlet</a></li>
+    <li><a href="https://www.spartoo.com/soldes-marque4-homme.php">Spartoo, soldes</a></li>
+    <li><a href="https://www.zalando.fr/promo-baskets-homme/nike/">Zalando, promo baskets</a></li>
+    <li><a href="https://www.zalando-prive.fr/">Privé by Zalando</a></li>
+    <li><a href="https://parrainduweb.fr/blog/veepee-chaussures">Veepee, fonctionnement (blog)</a></li>
+    <li><a href="https://www.dealabs.com/bons-plans/baskets-nike-air-max-95-en-cuir-gris-6790eur-au-lieu-de-200eur-66-de-reduction-3331237">Dealabs, vente Nike Showroomprivé</a></li>
+    <li><a href="https://www.courir.com/fr/c/sneakers-friday/">Courir, Black Weeks</a></li>
+    <li><a href="https://www.snipes.com/fr-fr/c/promo-promo-sneakers-1598">Snipes, promo sneakers</a></li>
+    <li><a href="https://www.i-run.fr/promos/soldes/asics.html">i-run, promos ASICS</a></li>
+    <li><a href="https://www.decathlon.fr/vc/nike-black-friday">Decathlon marketplace, Nike</a></li>
+    <li><a href="https://www.destockplus.com/acheter/c-954520-nike-blazer-mid-77-se-blanc-volt.html">Destockplus, lot Blazer Mid '77</a></li>
+    <li><a href="https://merkandi.us/categories/stock-lot-shoes/93">Merkandi, lots de chaussures</a></li>
+    <li><a href="https://www.fool.com/earnings/call-transcripts/2026/04/01/nike-nke-q3-2026-earnings-call-transcript/">Nike, résultats du 3e trimestre de l'exercice 2026</a></li>
+    <li><a href="https://showroomprivegroup.com/wp-content/uploads/2026/04/CP-SRP_FY25-resultats-CA-T1-2026_29042026_FR.pdf">Showroomprivé, résultats 2025</a></li>
+    <li><a href="https://www.lsa-conso.fr/veepee-remonte-la-pente-avec-3-3-milliards-de-ventes-generees-en-2024,460192">Veepee 2024, LSA</a></li>
+    <li><a href="https://www.ecommerce-nation.fr/showroomprive-cede-the-bradery-a-ses-fondateurs-pour-23-millions-deuros/">Cession de The Bradery</a></li>
+    <li><a href="https://www.malwarebytes.com/fr/blog/scams/2026/03/inside-a-network-of-20000-fake-shops">Malwarebytes, réseau de faux sites</a></li>
+    <li><a href="https://kohenavocats.fr/?p=2015970">Épuisement du droit de marque, Cabinet Kohen</a></li>
+    <li><a href="https://www.lemondedudroit.fr/pi-tic/278-propriete-intellectuelle-industrielle/34194-epuisement-des-droits-du-titulaire-de-la-marque.html">Épuisement hors EEE, Le Monde du Droit</a></li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>Étude de marché · déstockage de sneakers authentiques en France · novembre 2026. Document de travail : les prix évoluent chaque jour.</span>
+  <span><button type="button" class="copy" id="copy">Copier le lien</button> · <a href="../">Brief sourcing Binh Duong</a></span>
+</div></footer>
+
+<script>
+{
+const S=[
+ ["degriffstock","Dégriffstock","Déstockeur, Aix",35,100,1,7],
+ ["puma","Puma outlet officiel","Marque",38.5,80,1,56],
+ ["sportoutlet","Sport-Outlet","Déstockeur en ligne, DE",49,70,1,23],
+ ["flash","Veepee","Ventes flash",51,50,0,8],
+ ["edm","Espace des Marques","Déstockeur, Vendée",60,50,0,10],
+ ["modz","Modz","Dépôt-vente de boutiques",60,20,1,40],
+ ["zeshoes","ZeShoes","Chausseur, Puma seul",60,16,1,38],
+ ["adidas","adidas outlet officiel","Marque",65,38,0,13],
+ ["spartoo","Spartoo","Site + marketplace",65,33,0,9],
+ ["zalando","Zalando","Revendeur",72,23,1,99],
+ ["enseignes","Courir","Enseigne",90,0,1,22],
+ ["enseignes","Snipes","Enseigne",96,0,1,21],
+ ["decathlon","Decathlon marketplace","Vendeurs tiers",97,0,1,17],
+ ["irun","i-run","Spécialiste running",107.5,0,1,22],
+ ["asics","ASICS outlet officiel","Marque",112,6,1,48],
+ ["nike","Nike promo officielle","Marque",120,6,1,32],
+ ["sportsshoes","SportsShoes","Revendeur agréé, UK",120,6,1,18]
+];
+const MAX=140,x=v=>(v/MAX*100).toFixed(2)+"%",eur=v=>(Number.isInteger(v)?v:v.toFixed(1).replace(".",","))+" €";
+const ticks=[0,25,50,75,100,125].map(t=>`<span class="${t==50?'p':''}" style="left:${x(t)}">${t} €</span>`).join("");
+document.getElementById("rows").innerHTML=
+ `<div class="row axis"><div class="sp"></div><div class="ticks">${ticks}</div><div class="sp" style="font-size:13px;color:var(--mute)">≤ 50&nbsp;€</div></div>`+
+ S.map(([id,n,k,m,p,d,c])=>`<div class="row"><div class="nm"><a href="#f-${id}" data-open="${id}">${n}</a><small>${k} · n = ${c}</small></div><div class="trk"><div class="base"></div><div class="th" style="left:${x(50)}"></div><div class="bar" style="left:0;width:${x(m)}"></div><div class="dot ${d?'':'o'} ${m<=55?'hit':''}" style="left:${x(m)}"></div><div class="v" style="left:${x(m)}">${eur(m)}</div></div><div class="pc"><div class="m"><i style="width:${p}%"></i></div>${p} %</div></div>`).join("");
+
+const A=[
+ ["sportoutlet","Sport-Outlet","Sportspar GmbH, Eilenburg (DE), 2010, 100&nbsp;% en ligne","adidas, ASICS (pas de chaussures Nike)","49&nbsp;€","70&nbsp;%","Trustpilot 3,9 (472)","Le plus proche de la cible : de vrais vieux modèles (Ultraboost 20 à 44&nbsp;€). Port 8&nbsp;€ sous 100&nbsp;€.",1],
+ ["degriffstock","Dégriffstock","Aix-en-Provence, environ 25 magasins","adidas, Puma","35&nbsp;€","100&nbsp;%","Trustpilot 4,2 (3 382)","Prix bas mais choix très mince : 7 paires de ces 4 marques sur 141 baskets.",1],
+ ["edm","Espace des Marques","Vendée, depuis 2007, 17 magasins","Nike, adidas, Puma, ASICS","≈ 60&nbsp;€*","≈ 50&nbsp;%*","Trustpilot 4,6 (9 122)","Seul déstockeur avec les 4 marques et une forte réputation. Site non lisible automatiquement.",1],
+ ["modz","Modz","Arnas (69), dépôt-vente pour environ 2 500 boutiques","Nike 298, adidas 257, Puma 109 (homme)","60&nbsp;€","20&nbsp;%","Trustpilot 4,3 (15 918)","Vrai volume, mais fiches sans nom de modèle et −50&nbsp;% affiché partout.",0],
+ ["flash","Veepee / Privé by Zalando / Showroomprivé","Ventes flash réservées aux membres","Nike fréquent, adidas, Puma","≈ 51&nbsp;€*","≈ 50&nbsp;%*","—","Prix dans la cible, mais ventes ponctuelles, 4 à 6&nbsp;€ de port et retour souvent payant.",0],
+ ["puma","Puma outlet officiel","PUMA Europe","Puma seul","≈ 39&nbsp;€","80&nbsp;%","—","Authenticité garantie et prix bas, mais une seule marque.",0]
+];
+document.getElementById("actors").innerHTML=A.map(([id,n,w,b,m,p,r,v,g])=>`<tr><td data-l="Acteur"><a href="#f-${id}" data-open="${id}"><b>${n}</b></a>${g?' <span class="tag go">à creuser</span>':''}</td><td data-l="Qui">${w}</td><td data-l="Marques">${b}</td><td data-l="Médiane" class="n">${m}</td><td data-l="≤ 50&nbsp;€" class="n">${p}</td><td data-l="Avis" class="n">${r}</td><td data-l="Verdict">${v}</td></tr>`).join("")+
+ `<tr><td colspan="7" class="note" data-l="">* extraits de recherche. Hors cible (promotions de −10 à −40&nbsp;% sur des modèles actuels, médiane de 72 à 120&nbsp;€) : Zalando hors Puma, Courir, Snipes, i-run, SportsShoes.</td></tr>`;
+
+/* id, nom, catégorie, tag, médiane, ≤50, infos [libellé, texte], prix [modèle, barré, soldé] */
+const F=[
+ ["sportoutlet","Sport-Outlet","Déstockeur en ligne","go","49&nbsp;€","70&nbsp;%",[["Société","Sportspar GmbH, Eilenburg (Allemagne), fondée en 2010. 100&nbsp;% en ligne, sites FR, IT, NL, ES, PL. Chiffre d'affaires +30&nbsp;% sur l'exercice 2024."],["Modèle","Déstockage permanent de fins de série."],["Marques","adidas (17 chaussures homme), ASICS (7). Pas de chaussures Nike, Puma non lisible."],["Port / retour","Gratuit dès 100&nbsp;€, sinon 8&nbsp;€*. Politique de retour non trouvée."],["Avis","Trustpilot 3,9/5 (472), dont 22&nbsp;% à 1 étoile. Un avis évoque un manteau « pas authentique »."],["Attention","Une bonne part de l'échantillon est du futsal, du basket ou des pointes d'athlétisme."]],[["adidas Ultraboost 20","180","44,10"],["adidas NMD_R1","149,95","49,00"],["adidas Superstar","90","39,99"],["adidas AE 1 Low","110","34,99"],["adidas Crazy 1","150","34,30"],["adidas adiFOM Supernova","80","19,99"],["adidas Adios Pro","220","99,99"],["adidas 4DFWD x Strung","300","159,99"],["ASICS Gel-Mai Knit","190","29,99"],["ASICS Gel-Tactic","100","32,99"]],"https://www.sport-outlet.fr/collections/chaussures-pour-hommes"],
+ ["edm","Espace des Marques","Déstockeur, magasins + web","go","≈ 60&nbsp;€*","≈ 50&nbsp;%*",[["Société","Premier magasin en 2007 à Jard-sur-Mer (Vendée). 17 magasins dans l'Ouest et le Sud, plus de 180 salariés, entrepôt de 11 000 m², vente en ligne depuis 2019."],["Modèle","Déstockage permanent de fins de collection, présenté comme « 100&nbsp;% neufs et authentiques »."],["Marques","Nike, adidas, Puma, ASICS."],["Port / retour","Retrait gratuit en magasin. Seuil de livraison gratuite non trouvé."],["Avis","Trustpilot 4,6/5 (9 122), aucune mention de contrefaçon. Quelques doutes ponctuels sur amonavis.fr (2020-2024)."],["Attention","Site bloqué pour la lecture automatique : à vérifier dans un navigateur."]],[["Nike Vomero 18*","160","124,99"],["Nike Interact Run*","90","69,99"],["ASICS Patriot 14*","65","49,99"],["ASICS Gel-Kayano 12.1*","180","129,99"],["ASICS Gel-NYC*","150","119,99"],["adidas Adizero*","130","69,99"],["adidas Response*","65","39,99"],["adidas Duramo 10*","60","39,99"],["adidas Supernova Stride 2*","110","39,99"]],"https://www.espace-des-marques.com/en/sport/men/shoes"],
+ ["degriffstock","Dégriffstock","Déstockeur, magasins + web","go","35&nbsp;€","100&nbsp;%",[["Société","Aix-en-Provence, environ 25 magasins outlet, près de 20 ans d'activité."],["Modèle","Déstockage permanent multi-catégories (mode, maison, accessoires)."],["Marques","adidas et Puma. Ni Nike ni ASICS."],["Port / retour","Point relais gratuit dès 85&nbsp;€, retrait magasin gratuit. Retours jusqu'au 05/01/2027, −30&nbsp;% Black Friday sur les chaussures."],["Avis","Trustpilot 4,2/5 (3 382). Un doute sur du textile en novembre 2026, l'entreprise répond « 100&nbsp;% authentiques »."],["Attention","Faible profondeur : 7 paires des 4 marques sur 141 baskets homme."]],[["adidas Crazyquick Padel","120","48,99"],["adidas Predator Sala","120","41,99"],["adidas Adizero Aruku","140","48,99"],["adidas Cloudfoam Go Lounger","60","27,99"],["Puma Caven 2.0","69,99","34,99"]],"https://www.degriffstock.com/297-baskets-sneakers"],
+ ["modz","Modz","Dépôt-vente en ligne","","60&nbsp;€","20&nbsp;%",[["Société","SARL à Arnas (Rhône), fondée vers 2006, reprise en 2008 par un ancien manager de Noz. Environ 60 salariés."],["Modèle","Dépôt-vente des invendus d'environ 2 500 boutiques multimarques, avec une commission d'environ 60&nbsp;%."],["Marques","Côté homme : Nike 298 articles, adidas 257, Puma 109. Pas d'ASICS."],["Port / retour","Gratuit dès 100&nbsp;€, retour en point relais."],["Avis","Trustpilot 4,3/5 (15 918). Un seul avis évoque une « marchandise incertaine »."],["Attention","Fiches génériques sans nom de modèle et −50&nbsp;% sur tout : le prix barré est déclaré par la boutique déposante."]],[["Nike (fourchette)","100 à 200","50 à 100"],["Nike (le plus fréquent)","190","95"],["adidas (le plus fréquent)","110 à 120","55 à 60"],["Puma (le plus fréquent)","110","55"],["Puma (le plus bas)","60","30"]],"https://www.modz.fr/chaussures-homme/chaussures/baskets/"],
+ ["flash","Ventes flash : Veepee, Privé by Zalando, Showroomprivé","Ventes événementielles","","≈ 51&nbsp;€*","≈ 50&nbsp;%*",[["Modèle","Ventes de 2 à 5 jours réservées aux membres (inscription gratuite). Prix visibles uniquement une fois connecté."],["Veepee","Port de 3,99 à 5,99&nbsp;€, livraison 5 à 10 jours ouvrés après la fin de la vente, retour sous 14 jours généralement payant. Nike est la marque la plus fréquente."],["Privé by Zalando","Nom conservé en France (« Lounge by Zalando » ailleurs). Port forfaitaire de 3,90&nbsp;€, retours gratuits (sources tierces)."],["Showroomprivé","Une vente Nike de plus de 1 000 modèles jusqu'à −71&nbsp;% en 2026. Retours payants, environ 13&nbsp;€ selon un témoignage."],["Attention","Prix de référence parfois gonflés, échantillon très faible : offres Dealabs expirées."]],[["Veepee · Nike Dunk Retro*","—","47,99"],["Veepee · Nike Dunk High Panda*","—","42,99"],["Veepee · Nike Total 90*","—","34,99"],["Veepee · Nike Air Max Dn8*","—","59,99"],["Veepee · Puma Velocity Nitro 4*","—","54,99"],["Showroomprivé · Nike Air Max 95 cuir*","200","67,90"],["Showroomprivé · Nike Cortez*","—","49,90"],["Showroomprivé · adidas Jabbar Lo*","—","32,90"]],"https://www.zalando-prive.fr/"],
+ ["puma","Puma outlet officiel","Outlet de marque","","≈ 39&nbsp;€","80&nbsp;%",[["Volume","706 articles homme et 954 femme, avec beaucoup de modèles unisexes en double."],["Composition","Surtout du lifestyle d'entrée et de milieu de gamme (prix public de 50 à 130&nbsp;€). Peu de running technique."],["Port / retour","4,95&nbsp;€, gratuit dès 40&nbsp;€. Retours 30 jours, 60 jours avec un compte (à confirmer pour la France)."],["Remise","−50&nbsp;% de remise médiane, de −29 à −69&nbsp;%."]],[["Mostro OG Prime","130","40"],["Speedcat OG","110","36"],["RS Surge","120","49"],["Palermo","90","37"],["CA Pro Classic II","90","38 à 45"],["Easy Rider Vintage","100","40"],["Karmen II","70","35"],["Smash 3.0","60","30 à 37"],["Anzarun Lite","55","30"],["Deviate NITRO 4 x HYROX","170","102"]],"https://eu.puma.com/fr/fr/outlet/homme/chaussures"],
+ ["adidas","adidas outlet officiel","Outlet de marque","","≈ 65&nbsp;€*","≈ 38&nbsp;%*",[["Accès","Pages bloquées pour la lecture automatique : chiffres tirés d'extraits de recherche non datés."],["Remise","−40&nbsp;% de remise médiane. Remise supplémentaire Black Friday dès 60&nbsp;€ de panier (20/11 au 03/12), certains prix réservés aux membres adiClub."],["Port / retour","Gratuits selon des agrégateurs, non confirmé par une page officielle."]],[["Ultraboost 5 (H)*","180","90"],["Samba Jp*","130","65"],["Gazelle*","110","77"],["Adizero Boston 12*","160","108,80"],["Runfalcon 6*","60","36"],["Duramo SL*","60","36"],["Galaxy 6*","55","35,75"]],"https://www.adidas.fr/outlet-chaussures"],
+ ["nike","Nike promotions officielles","Outlet de marque","x","≈ 120&nbsp;€","6&nbsp;%",[["Volume","989 articles en promotion (tous âges), dont 122 en running."],["Remise","−40&nbsp;% de remise médiane, de −20 à −50&nbsp;%. Les prix sous 50&nbsp;€ concernent surtout l'enfant et l'ado."],["Port / retour","5&nbsp;€, gratuit dès 50&nbsp;€ pour les membres et dès 99&nbsp;€ sinon. Retours gratuits sous 30 jours, 60 jours pour les achats de novembre et décembre 2026."]],[["Alphafly 3","309,99","154,99"],["Vomero 18","159,99","95,99"],["Pegasus 42 (F)","139,99","83,99"],["Air Max 90","149,99","104,99"],["P-6000","129,99","90,99"],["Air Jordan 1 Mid","139,99","69,99"],["Cortez SE (F)","99,99","49,99"],["Quest 7 (F)","79,99","47,99"]],"https://www.nike.com/fr/w/promotions-chaussures-3yaepzy7ok"],
+ ["asics","ASICS outlet officiel","Outlet de marque","x","112&nbsp;€","6&nbsp;%",[["Volume","280 articles homme, 164 en running."],["Saisons","Clairement la génération précédente : Nimbus 27, Kayano 32, Novablast 5, alors que Nimbus 28, Kayano 33 et Novablast 6 sont au prix plein ailleurs."],["Remise","−30&nbsp;% très uniforme, plus −20&nbsp;% dès 2 articles : la médiane effective tombe alors à environ 90&nbsp;€."]],[["Gel-Nimbus 27","200","140"],["Gel-Kayano 32","200","140"],["Gel-Cumulus 27","160","112"],["Novablast 5","150","105"],["GT-1000 14","130","78"],["Gel-Pulse 16","110","65"],["Gel-Excite 10","90","50"]],"https://outlet.asics.com/fr/fr-fr/outlet-men-shoes/c/ao10200000/"],
+ ["zalando","Zalando","Revendeur en ligne","x","72&nbsp;€","23&nbsp;%",[["Volume","Environ 2 350 articles soldés côté homme : Nike 491, adidas 809, Puma 752, ASICS environ 296 (surtout running)."],["Par marque","Médiane Puma 37&nbsp;€ (83&nbsp;% ≤ 50&nbsp;€), Nike 72&nbsp;€ (12&nbsp;%), adidas 83&nbsp;€ (0&nbsp;%), ASICS 120&nbsp;€ (0&nbsp;%)."],["Port / retour","Gratuit dès 34&nbsp;€, satisfait ou remboursé 30 jours. Le prix barré est souvent un « prix médian »."],["Stock","Modèles phares actuels, pas de fond de stock ancien."]],[["Nike Air Force 1 '07","119,95","71,95"],["Nike V5 RNR","89,99","53,99"],["adidas Campus 00s","119,95","57,95"],["adidas Samba OG","119,95","77,95"],["Puma Mostro OG","130","39,95"],["Puma Anzarun","55","22,95"],["ASICS Novablast 6","159,95","103,95"],["ASICS Gel-Nimbus 28","199,95","139,95"]],"https://www.zalando.fr/promo-baskets-homme/nike/"],
+ ["enseignes","Enseignes sneakers : Courir, Snipes, Foot Locker, JD Sports","Enseignes","x","90 à 96&nbsp;€","0&nbsp;%",[["Courir","254 articles Black Weeks, remises de 17 à 40&nbsp;%, médiane 90&nbsp;€. Retours jusqu'au 09/01/2027."],["Snipes","1 362 sneakers en promotion, remises de 10 à 30&nbsp;% (+5&nbsp;% membres), médiane 96&nbsp;€. Port gratuit dès 60&nbsp;€."],["Foot Locker","−20&nbsp;% dès 50&nbsp;€ pour les membres FLX. Grille illisible, aucun prix relevé."],["JD Sports","692 chaussures homme en promotion (adidas 456, Nike 67). Grille illisible, une Samba OG à 65&nbsp;€*."]],[["Courir · Nike Air Force 1","120","72"],["Courir · adidas Samba OG","130","100"],["Courir · ASICS Gel-1130","120","72"],["Snipes · Nike Air Force 1 '07","119,99","95,99"],["Snipes · adidas Stan Smith","109,99","76,99"]],"https://www.courir.com/fr/c/sneakers-friday/"],
+ ["decathlon","Decathlon marketplace","Vendeurs tiers","x","97&nbsp;€","0&nbsp;%",[["Volume","Environ 3 100 articles « Nike Black Friday », vêtements compris. Aucune vente directe par Nike relevée."],["Vendeurs","Downtown Stock vend de vieux modèles avec −32 à −41&nbsp;%. Geturbrick revend au-dessus du prix public. WE HAVE IT, Sports Lab FR, StreetShoesAddict et d'autres sont présents."],["Attention","Vérifier le vendeur de chaque fiche : le mélange de déstockage et de revente « hype » brouille les prix."]],[["Downtown Stock · Nike Air Vortex","100","64,80"],["Downtown Stock · Nike Cortez","120","81"],["Downtown Stock · Nike Air Max 200 SE","140","97,20"],["Mode Shoes · Nike V5 RNR","—","55,92"],["Geturbrick · Nike Air Max 97","—","401"]],"https://www.decathlon.fr/vc/nike-black-friday"],
+ ["irun","i-run","Spécialiste running","x","107,50&nbsp;€","0&nbsp;%",[["Volume","24 chaussures ASICS en promotion, Black Friday « jusqu'à −70&nbsp;% » du 18/11 au 01/12."],["Stock","Génération actuelle, remise médiane de 25&nbsp;% sur un prix barré médian de 150&nbsp;€."],["Port / retour","Gratuit dès 60&nbsp;€, retour sous 30 ou 60 jours (la page se contredit)."]],[["ASICS Gel-Cumulus 28","150","94"],["ASICS Gel-Nimbus 28","200","140"],["ASICS Gel-Kayano 33","200","150"],["ASICS Novablast 6","160","125"],["ASICS Gel-Pulse 17","110","77"],["ASICS Gel-Venture 11","80","64"]],"https://www.i-run.fr/promos/soldes/asics.html"],
+ ["sportsshoes","SportsShoes","Revendeur agréé, Royaume-Uni","x","120&nbsp;€","6&nbsp;%",[["Société","Bradford (Royaume-Uni), expédition depuis le Royaume-Uni. Revendeur agréé des marques."],["Volume","2 351 chaussures en outlet, toutes marques. Running technique récent (2025-2026), remises de 20 à 40&nbsp;%."],["Port / retour","Retour à la charge du client (environ 18&nbsp;€), risque de frais de douane."],["Avis","Trustpilot 4,5/5 (117 336)."]],[["adidas Adios Pro 4","—","174,99"],["adidas Evo SL","—","119,99"],["ASICS Fuji Lite 5","—","77,49"],["ASICS Trail Scout 3","—","43,39"],["Nike Pegasus 41","—","89,99"],["Puma Deviate Nitro Elite 4","—","180,99"]],"https://www.sportsshoes.com/fr-fr/products/sale/shoes"],
+ ["spartoo","Spartoo","Site + marketplace","x","≈ 65&nbsp;€*","≈ 33&nbsp;%*",[["Société","SAS de Grenoble, fondée en 2006. Vente en propre et marketplace (vendeur « D-stock » repéré)."],["Accès","Pages bloquées par un contrôle anti-robot : prix tirés d'extraits de recherche."],["Avis","Trustpilot 4,1/5 (125 047). Vérifier le vendeur au cas par cas."]],[["Nike Legend Essential 2*","58,99","44,24"],["ASICS Gel-Lyte Runner 3*","—","47,99"],["ASICS Gel-Quantum 180 4*","139","83,40"],["adidas Samba OG*","—","54"],["Puma RS-X3*","—","65,40"]],"https://www.spartoo.com/soldes-marque4-homme.php"],
+ ["zeshoes","ZeShoes","Chausseur avec promotions","x","60&nbsp;€","16&nbsp;%",[["Société","SAS à Voiron (Isère), depuis 2007, 2 magasins."],["Marques","Puma uniquement parmi les 4 (page ASICS sans stock significatif)."],["Port / retour","Gratuit dès 89,90&nbsp;€, échange sous 100 jours."],["Avis","Trustpilot 3,1/5 (seulement 16 avis)."]],[["Puma Smash 3","59,95","32,97"],["Puma Flexfocus Lite","49,96","39,96"],["Puma Caven","69,90","59,42"],["Puma Velocity Nitro","129,95","129,95"]],"https://www.zeshoes.com/fr/1450-basket-homme"]
+];
+const tg={go:'<span class="tag go">à creuser</span>',x:'<span class="tag x">hors cible</span>',"":""};
+document.getElementById("fichelist").innerHTML=F.map(([id,n,k,t,m,p,info,pr,u])=>`<details id="f-${id}"><summary><span class="t">${n}<small>${k}</small></span><span class="s">${tg[t]}<span class="tag">médiane <em>${m}</em></span><span class="tag">≤ 50&nbsp;€ : ${p}</span></span></summary><div class="fb"><dl>${info.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}<dt>Page relevée</dt><dd><a href="${u}" rel="noopener">${new URL(u).hostname.replace("www.","")}</a></dd></dl><div class="scroll"><table><thead><tr><th>Modèle</th><th>Prix barré</th><th>Prix soldé</th></tr></thead><tbody>${pr.map(([a,b,c])=>`<tr><td>${a}</td><td class="n">${b}${b!=="—"?" €":""}</td><td class="n"><b>${c} €</b></td></tr>`).join("")}</tbody></table></div></div></details>`).join("");
+
+const openF=id=>{const d=document.getElementById("f-"+id);if(d)d.open=true;};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-open]");if(a)openF(a.dataset.open);});
+const fromHash=()=>{const h=location.hash.slice(1);if(/^f-[a-z]+$/.test(h)){openF(h.slice(2));document.getElementById(h)?.scrollIntoView();}};
+window.addEventListener("hashchange",fromHash);fromHash();
+
+const $=id=>document.getElementById(id),f=v=>v.toFixed(2).replace(".",",")+" €";
+const calc=()=>{
+ const pv=+$("pv").value,pa=+$("pa").value,rt=+$("rt").value/100,ac=+$("ac").value;
+ $("pvo").textContent=pv+" €";$("pao").textContent=f(pa);$("rto").textContent=Math.round(rt*100)+" %";$("aco").textContent=f(ac);
+ const ht=pv/1.2,lg=6.5,ret=rt*12,pay=pv*.015,cap=ht-lg-ret-pay-ac,m=cap-pa,pct=m/ht*100;
+ const L=[["Prix HT",f(ht)],["Expédition","− "+f(lg)],["Retours (coût moyen)","− "+f(ret)],["Paiement","− "+f(pay)],["Acquisition","− "+f(ac)],["Achat marchandise","− "+f(pa)],["Prix d'achat maximal (marge nulle)",f(cap)],["Marge par paire",`<span class="${m<0?'neg':''}">${f(m)} · ${pct.toFixed(0)} %</span>`]];
+ $("res").innerHTML=L.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join("");
+};
+["pv","pa","rt","ac"].forEach(i=>$(i).addEventListener("input",calc));
+document.querySelectorAll(".presets button").forEach(b=>b.addEventListener("click",()=>{const [a,c,d,e]=b.dataset.p.split(",");$("pv").value=a;$("pa").value=c;$("rt").value=d;$("ac").value=e;calc();}));
+calc();
+
+$("copy").addEventListener("click",async()=>{const b=$("copy");try{await navigator.clipboard.writeText(location.href.split("#")[0]);b.textContent="Lien copié";}catch(e){b.textContent=location.href.split("#")[0];}setTimeout(()=>b.textContent="Copier le lien",2500);});
+}
+</script>
+</body>
+</html>
